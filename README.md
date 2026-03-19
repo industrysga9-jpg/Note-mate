@@ -1,0 +1,2 @@
+# Note-mate
+School companion
